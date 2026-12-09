@@ -117,3 +117,5 @@ Frontend:
 ## Security and production caution
 
 This repository includes serious security-oriented building blocks, but production election deployment requires formal threat modeling, external audits, key management hardening, and legal/regulatory controls before real-world use.
+
+[![Ryan P. Walsh](.github/ryan-p-walsh.svg)](https://github.com/rpwalsh)
